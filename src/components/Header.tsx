@@ -33,15 +33,6 @@ export function Header() {
             Итоги встречи
           </span>
         </div>
-
-        <div className="flex items-center gap-5">
-          <a
-            href="#workspace"
-            className="rg-btn-primary inline-flex items-center whitespace-nowrap px-4 py-2 text-[12px]"
-          >
-            Начать
-          </a>
-        </div>
       </div>
     </header>
   );
