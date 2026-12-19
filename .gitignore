@@ -1,0 +1,19 @@
+# Зависимости
+node_modules/
+
+# Сборка Next.js
+.next/
+out/
+build/
+next-env.d.ts
+
+# Переменные окружения и секреты
+.env
+.env.local
+.env.*.local
+
+# Логи и служебные файлы
+npm-debug.log*
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
